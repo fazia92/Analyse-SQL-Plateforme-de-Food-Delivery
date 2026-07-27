@@ -42,10 +42,4 @@ Les requêtes répondent à des questions business regroupées en plusieurs axes
 
 ## 📌 À propos
 
-Ce projet fait partie de mon portfolio data (SQL & Power BI), constitué dans le cadre du développement de mes compétences en analyse de données.
-
-👉 Retrouvez mes autres projets sur [lien vers votre portfolio]
-
-## 📬 Contact
-
-N'hésitez pas à me contacter sur [LinkedIn](lien vers votre profil) pour toute question ou collaboration.
+Ce projet fait partie de mon portfolio data (SQL, Power BI et python), constitué dans le cadre du développement de mes compétences en analyse de données.
